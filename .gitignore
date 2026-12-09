@@ -1,0 +1,26 @@
+# Runtime credentials and local config — never commit these,
+# even if copied into the repo tree by accident.
+htpasswd
+.pickle_password
+**/htpasswd
+**/.pickle_password
+**/oauth2-proxy.cfg
+**/oauth2-proxy/*.cfg
+**/*.sqlite
+**/*.sqlite-journal
+**/*.db
+**/ports.env
+.env
+.env.*
+*.key
+*.pem
+cookie_secret*
+secrets*.json
+credentials*.json
+client_secret*.json
+
+# Local data workspace and logs
+pickle-web-workspace/
+*.log
+*.bak
+*~
